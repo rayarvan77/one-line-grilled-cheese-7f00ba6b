@@ -1,8 +1,8 @@
 # One-Line Grilled Cheese
 
 ![make.fun](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b.svg)
-![submissions](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/submissions.svg)
-![score](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/score.svg)
+![Rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/rayarvan77/one-line-grilled-cheese-7f00ba6b/rank.svg)
+![Reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/rayarvan77/one-line-grilled-cheese-7f00ba6b/reward.svg)
 
 An entry for the grilled cheese one-liner bounty on [make.fun](https://make.fun),
 competition page: https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b
